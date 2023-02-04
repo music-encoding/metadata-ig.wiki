@@ -1,2 +1,0 @@
-# 2020-11-02 | MEI Working Meeting
-[https://docs.google.com/document/d/1rHL5bDrjYR9R0nLlIWiDERlTH-UWqxOEoMhYz4Cqkls/edit](https://docs.google.com/document/d/1rHL5bDrjYR9R0nLlIWiDERlTH-UWqxOEoMhYz4Cqkls/edit)
